@@ -1,1 +1,1 @@
-If it's still difficult, you can chat with me on Discord MulqiGaming64#7290
+If it's still difficult or want give suggestions, you can chat with me on Discord MulqiGaming64#7290
